@@ -1,0 +1,14 @@
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao3\bin\Debug\net8.0\Questao3.exe
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao3\bin\Debug\net8.0\Questao3.deps.json
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao3\bin\Debug\net8.0\Questao3.runtimeconfig.json
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao3\bin\Debug\net8.0\Questao3.dll
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao3\bin\Debug\net8.0\Questao3.pdb
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao3\obj\Debug\net8.0\Questao3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao3\obj\Debug\net8.0\Questao3.AssemblyInfoInputs.cache
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao3\obj\Debug\net8.0\Questao3.AssemblyInfo.cs
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao3\obj\Debug\net8.0\Questao3.csproj.CoreCompileInputs.cache
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao3\obj\Debug\net8.0\Questao3.dll
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao3\obj\Debug\net8.0\refint\Questao3.dll
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao3\obj\Debug\net8.0\Questao3.pdb
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao3\obj\Debug\net8.0\Questao3.genruntimeconfig.cache
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao3\obj\Debug\net8.0\ref\Questao3.dll

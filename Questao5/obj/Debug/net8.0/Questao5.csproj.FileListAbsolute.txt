@@ -1,0 +1,14 @@
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao5\obj\Debug\net8.0\Questao5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao5\obj\Debug\net8.0\Questao5.AssemblyInfoInputs.cache
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao5\obj\Debug\net8.0\Questao5.AssemblyInfo.cs
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao5\obj\Debug\net8.0\Questao5.csproj.CoreCompileInputs.cache
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao5\bin\Debug\net8.0\Questao5.exe
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao5\bin\Debug\net8.0\Questao5.deps.json
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao5\bin\Debug\net8.0\Questao5.runtimeconfig.json
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao5\bin\Debug\net8.0\Questao5.dll
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao5\bin\Debug\net8.0\Questao5.pdb
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao5\obj\Debug\net8.0\Questao5.dll
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao5\obj\Debug\net8.0\refint\Questao5.dll
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao5\obj\Debug\net8.0\Questao5.pdb
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao5\obj\Debug\net8.0\Questao5.genruntimeconfig.cache
+C:\Users\452257624\Documents\atividade(durante-correcao_da-prova)\Questao5\obj\Debug\net8.0\ref\Questao5.dll
